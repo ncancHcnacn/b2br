@@ -264,8 +264,4 @@ AI (Claude) was used as a support tool, never as a replacement for understanding
 | Task | Usage |
 |------|-------|
 | 🧠 Concepts | Explanations of LVM, LUKS, AppArmor vs SELinux, UFW vs firewalld |
-| 🐛 Troubleshooting | Diagnosing configuration issues (e.g. the `403` on local WordPress access with Lighttpd) |
-| 📡 Monitoring | `crontab` / `wall` setup and retrieving the VM signature |
 | 📝 Documentation | Structuring and writing this README from my own technical choices |
-
-All configurations were done, tested and understood by me.
